@@ -1,0 +1,5 @@
+{
+  "name": "Santander Mind Monitoring",
+  "description": "A local dashboard to monitor real-time data from a Python script, designed with the Santander corporate branding.",
+  "requestFramePermissions": []
+}
